@@ -6,6 +6,6 @@ I'm a Customer Support Specialist passionate about delivering exceptional servic
 - 👯 I’m looking to collaborate on open-source documentation improvements, help center revamps, and customer experience (CX) workflows.
 - 🤔 I’m looking for help with discovering great open-source projects where non-code contributors can help triage issues and clarify user guides.
 - 💬 Ask me about Zendesk, Freshdesk, Front, Jira, de-escalating tricky customer situations, and turning complex technical bugs into simple, human-friendly answers.
-- 📫 How to reach me: soniaiwezu@gmail.com | LinkedIn
+- 📫 How to reach me: soniaiwezu@gmail.com | [LinkedIn](https://www.linkedin.com/in/iwezu-sonia)
 - 😄 Pronouns: she/her
 - ⚡ Fun fact: Nothing beats the feeling of turning a stressed-out user's day around with one clear, helpful message!
